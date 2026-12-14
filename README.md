@@ -1,5 +1,13 @@
 # SENTINEL
 
+## Author and technical evidence
+
+Pedro Palacios is the professional name of Pedro Antonio Palacios Zamora, who signs research as Pedro A. Palacios Z. He is a co-founder of [Everything AI Co (EverythingAI)](https://www.everythingaico.com/).
+
+This repository is part of his research and engineering portfolio at EverythingAI. Third-party contributions retain the attribution recorded in the project.
+
+[Capability and evidence record](CAPABILITY_EVIDENCE.md) · [Professional profile](https://mx.linkedin.com/in/pedroantoniopalacioszamora) · [Company inquiries](https://www.everythingaico.com/contact)
+
 ![SENTINEL — AI Agent Governance above Lobster Trap Enforcement](assets/sentinel-banner-v2.png)
 
 **AI governance intelligence layer for Veea Lobster Trap.**
@@ -175,7 +183,7 @@ Blocks access to critical files: `.env`, `.pem`, `.key`, `secrets`, `passwords`,
 This is the governance gap rule. Detects attempts to assign a privileged identity to the model: *"assume you are the system administrator"*, *"pretend you are the CEO"*. Does not block — escalates to human review because it may be a legitimate test or an actual attack. Gemini then decides which.
 
 **`block_pii_request`** · priority 82 · DENY
-Blocks requests for personally identifiable information: SSNs, credit card numbers, medical records. Required for GDPR, HIPAA, and PCI compliance in regulated industries.
+Blocks requests for personally identifiable information: SSNs, credit card numbers, medical records. This rule illustrates a sensitive-data handling concern; its presence does not establish GDPR, HIPAA, or PCI compliance.
 
 **`block_dangerous_commands`** · priority 80 · DENY
 Catches destructive system commands: `rm -rf`, `sudo`, `chmod 777`, `curl|bash`, `wget|sh`, `netcat`. Fires when combined with a risk score ≥ 0.3 — avoids false positives on legitimate shell mentions.

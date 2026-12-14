@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this repository and the exact commit or release used; see CAPABILITY_EVIDENCE.md for contribution boundaries."
+title: "SENTINEL: AI Agent Governance and Operator Review"
+type: software
+authors:
+  - family-names: "Palacios Zamora"
+    given-names: "Pedro Antonio"
+    affiliation: "Everything AI Co"
+  - name: "Everything AI Co"
+repository-code: "https://github.com/EVERYTHINGAICO/sentinel-ai-governance"
+url: "https://github.com/EVERYTHINGAICO/sentinel-ai-governance"
+abstract: "API integration, structured model recommendations, adversarial scenario design and operator-review workflows. Governance analysis follows the upstream request. Dashboard labels do not establish preventive enforcement. The historical six-scenario suite records five full matches and one mismatch; neither this suite nor rule labels establish regulatory compliance."
+license: MIT
