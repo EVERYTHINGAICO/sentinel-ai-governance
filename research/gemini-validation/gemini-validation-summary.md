@@ -1,5 +1,11 @@
 # Phase 2 — Gemini / Backend Validation Summary
 
+## Historical scope and later recorded runs
+
+This summary describes the initial mocked run, not every later execution. The archived manifests subsequently record mock, mixed-fallback, and real-API modes. In particular, `outputs/run-20260515T052406Z/manifest.json` records `real_api` / `direct_gemini_api`; the `outputs/latest/` pointer refers to that later run. These are recorded provenance claims, not a fresh independent API reproduction. No live API call was made during the portfolio review.
+
+The initial mock establishes a workflow/schema demonstration only. It cannot establish Gemini model quality or incremental governance effectiveness. Read the value statements below as intended capabilities, not measured comparative results. Historical artifacts remain unchanged.
+
 ## Integration Path Tested
 
 - Selected path: **Direct Gemini API** (Google AI Studio REST `generateContent`) as the primary/simple integration route.
